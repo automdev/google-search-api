@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://www.autom.dev"><img src="images/banner.png" alt="Google Search API by Autom" width="100%"></a>
+  <a href="https://www.autom.dev?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=google-search-api"><img src="images/banner.png" alt="Google Search API by Autom" width="100%"></a>
 </p>
 
 # Google Search API
 
-[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/CFj3ph8aHU) [![Get API key](https://img.shields.io/badge/Autom-Get%20an%20API%20key-111827)](https://app.autom.dev/register) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://docs.autom.dev) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/CFj3ph8aHU) [![Get API key](https://img.shields.io/badge/Autom-Get%20an%20API%20key-111827)](https://app.autom.dev/register?utm_source=github&utm_medium=referral&utm_campaign=google-search-api) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://docs.autom.dev?utm_source=github&utm_medium=referral&utm_campaign=google-search-api) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 The **Autom Google Search API** returns Google results — organic results, knowledge graph, related questions and pagination — as structured JSON.
 
@@ -33,7 +33,7 @@ Use it for rank tracking, SEO audits, market research or grounding LLMs with fre
 
 ## How it works
 
-1. **Create a Autom account** and copy your API key from the [dashboard](https://app.autom.dev/register).
+1. **Create a Autom account** and copy your API key from the [dashboard](https://app.autom.dev/register?utm_source=github&utm_medium=referral&utm_campaign=google-search-api).
 2. **Call `https://api.autom.dev`** with the header `x-api-key: YOUR_API_KEY`.
 3. **Use the result** in your app — no infrastructure to run.
 
@@ -354,11 +354,11 @@ Ready-to-run examples live in [`examples/`](examples); each reads your key from 
 
 ### How do I authenticate?
 
-Create an account on [Autom](https://app.autom.dev/register), copy your API key and send it in the `x-api-key` header of every request to `https://api.autom.dev`.
+Create an account on [Autom](https://app.autom.dev/register?utm_source=github&utm_medium=referral&utm_campaign=google-search-api), copy your API key and send it in the `x-api-key` header of every request to `https://api.autom.dev`.
 
 ### How much does a request cost?
 
-Credits per call: `/v1/google/search` **1**, `/v1/google/search/light` **1**. See [Autom pricing](https://www.autom.dev/pricing).
+Credits per call: `/v1/google/search` **1**, `/v1/google/search/light` **1**. See [Autom pricing](https://www.autom.dev/pricing?utm_source=github&utm_medium=referral&utm_campaign=google-search-api).
 
 ### Which languages are supported?
 
@@ -395,18 +395,18 @@ Use Autom from your own language with a typed client:
 ## Support
 
 - 💬 Join the [Discord](https://discord.gg/CFj3ph8aHU) to ask questions and share what you build.
-- 📚 Read the [API reference](https://docs.autom.dev).
-- 🔑 [Get your API key](https://app.autom.dev/register).
+- 📚 Read the [API reference](https://docs.autom.dev?utm_source=github&utm_medium=referral&utm_campaign=google-search-api).
+- 🔑 [Get your API key](https://app.autom.dev/register?utm_source=github&utm_medium=referral&utm_campaign=google-search-api).
 
 ---
 
 <p align="center">
-  <a href="https://www.autom.dev">
+  <a href="https://www.autom.dev?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=google-search-api">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg">
       <img src="images/logo.svg" alt="Autom" height="28">
     </picture>
   </a>
   <br>
-  <sub>Built by <a href="https://www.autom.dev">Autom</a>. Examples are released under the MIT license.</sub>
+  <sub>Built by <a href="https://www.autom.dev?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=google-search-api">Autom</a>. Examples are released under the MIT license.</sub>
 </p>
